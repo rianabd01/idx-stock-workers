@@ -32,41 +32,38 @@ def run_once(limit: int, sleep_seconds: float = 0.5) -> dict:
             )
             articles = list(cur.fetchall())
 
-        result = {
-            "articles_checked": len(articles),
-            "summarized": 0,
-            "errors": [],
-        }
+    result = {
+        "articles_checked": len(articles),
+        "summarized": 0,
+        "errors": [],
+    }
 
-        for row in articles:
-            try:
-                summary = summarize_article(config, row["title"], row["content"])
-                if summary:
+    for row in articles:
+        try:
+            summary = summarize_article(config, row["title"], row["content"])
+            if summary:
+                with get_connection() as conn:
                     save_article_summary(conn, row["id"], summary)
                     conn.commit()
-                    result["summarized"] += 1
-                    print(f"summary ok {row['id']}: {summary[:80]}", flush=True)
-            except Exception as exc:
-                try:
-                    conn.rollback()
-                except Exception:
-                    pass
-                err_str = str(exc).lower()
-                result["errors"].append(
-                    {"article_id": row["id"], "error": str(exc)[:300]}
+                result["summarized"] += 1
+                print(f"summary ok {row['id']}: {summary[:80]}", flush=True)
+        except Exception as exc:
+            err_str = str(exc).lower()
+            result["errors"].append(
+                {"article_id": row["id"], "error": str(exc)[:300]}
+            )
+            if "429" in err_str:
+                print(
+                    "[WARN] AI rate limited (429). Sleeping 30s before stopping batch...",
+                    flush=True,
                 )
-                if "429" in err_str:
-                    print(
-                        "[WARN] AI rate limited (429). Sleeping 30s before stopping batch...",
-                        flush=True,
-                    )
-                    time.sleep(30)
-                    break
-                if "connection" in err_str or "shutdown" in err_str:
-                    break
-            time.sleep(sleep_seconds)
+                time.sleep(30)
+                break
+            if "connection" in err_str or "shutdown" in err_str:
+                break
+        time.sleep(sleep_seconds)
 
-        return result
+    return result
 
 
 def main() -> None:
