@@ -588,3 +588,4043 @@ Metode: homepage + halaman profil/hubungan-investor situs resmi tiap emiten di-f
 - Snapshot 2026-10-04: kapitalisasi ±Rp62,82 miliar.
 
 
+
+## TIRT — Tirta Mahakam Resources Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: lembarsaham.com/fundamental-saham/emiten/TIRT (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## TKIM — PT Pabrik Kertas Tjiwi Kimia Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: lembarsaham.com/fundamental-saham/emiten/TKIM (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## TLDN — Teladan Prima Agro Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: lembarsaham.com/fundamental-saham/emiten/TLDN (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## TINS — Timah (Persero) Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: lembarsaham.com/fundamental-saham/emiten/TINS (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## TIRA — Tira Austenite Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: lembarsaham.com/fundamental-saham/emiten/TIRA (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## TIFA — KDB Tifa Finance Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: lembarsaham.com/fundamental-saham/emiten/TIFA (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## TGUK — PT Platinum Wahab Nusantara Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: lembarsaham.com/fundamental-saham/emiten/TGUK (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## TGRA — Terregra Asia Energy Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: lembarsaham.com/fundamental-saham/emiten/TGRA (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## TGKA — Tigaraksa Satria Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: lembarsaham.com/fundamental-saham/emiten/TGKA (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## TFCO — Tifico Fiber Indonesia Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: lembarsaham.com/fundamental-saham/emiten/TFCO (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## TFAS — PT Telefast Indonesia Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: lembarsaham.com/fundamental-saham/emiten/TFAS (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## TELE — Omni Inovasi Indonesia Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: lembarsaham.com/fundamental-saham/emiten/TELE (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## VICI — PT Victoria Care Indonesia Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/VICI/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## TOSK — PT Topindo Solusi Komunika Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/TOSK/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## UNSP — PT Bakrie Sumatera Plantations Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/UNSP/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## TOPS — PT Totalindo Eka Persada Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/TOPS/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## TOOL — PT Rohartindo Nusantara Luas Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/TOOL/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## TOBA — PT TBS Energi Utama Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/TOBA/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## TNCA — PT Trimuda Nuansa Citra Tbk
+- Klasifikasi: IDX IC Transportasi dan Logistik.
+- Sumber: stockanalysis.com/quote/idx/TNCA/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## TMPO — PT Tempo Inti Media Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/TMPO/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## TMAS — PT Temas Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/TMAS/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## TCID — PT Mandom Indonesia Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/TCID/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## TBMS — PT Tembaga Mulia Semanan Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/TBMS/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## TCPI — PT Transcoal Pacific Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/TCPI/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## TEBE — PT Dana Brata Luhur Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/TEBE/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## TBIG — PT Tower Bersama Infrastructure Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/TBIG/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## TBLA — PT Tunas Baru Lampung Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/TBLA/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## TAYS — PT Jaya Swarasa Agung Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/TAYS/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## TARA — PT Agung Semesta Sejahtera Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/TARA/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## TAXI — PT Express Transindo Utama Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/TAXI/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## TAPG — PT Triputra Agro Persada Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/TAPG/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## TAMA — PT Lancartama Sejati Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/TAMA/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## TAMU — PT Pelayaran Tamarin Samudra Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/TAMU/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## TALF — PT Tunas Alfin Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/TALF/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## SWID — PT Saraswanti Indoland Development Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/SWID/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## SWAT — PT Sriwahana Adityakarta Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/SWAT/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## SURI — PT Maja Agung Latexindo Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/SURI/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## SURE — PT Super Energy Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/SURE/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## SUPR — PT Solusi Tunas Pratama Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/SUPR/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## SUPA — PT Super Bank Indonesia Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/SUPA/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## SUNI — PT Sunindo Pratama Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/SUNI/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## SULI — PT SLJ Global Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/SULI/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## STTP — PT Siantar Top Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/STTP/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## STAR — PT Calculus Global Ventures Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/STAR/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## STRK — PT Lovina Beach Brewery Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/STRK/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## STAA — PT Sumber Tani Agung Resources Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/STAA/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## SSTM — PT Sunson Textile Manufacturer Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/SSTM/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## SSMS — PT Sawit Sumbermas Sarana Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/SSMS/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## SSIA — PT Surya Semesta Internusa Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/SSIA/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## SRAJ — PT Sejahteraraya Anugrahjaya Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/SRAJ/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## SRSN — PT Indo Acidatama Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/SRSN/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## SQMI — PT Wilton Makmur Indonesia Tbk.
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/SQMI/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## SPTO — PT Surya Pertiwi Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/SPTO/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## SPMA — PT Suparma Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/SPMA/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## SOUL — PT Mitra Tirta Buwana Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/SOUL/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## SOTS — PT Satria Mega Kencana Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/SOTS/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## SOSS — PT Alsok Indonesia Services Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/SOSS/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## SONA — PT Sona Topas Tourism Industry Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/SONA/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## SOLA — PT Xolare RCR Energy Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/SOLA/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## SOHO — PT Soho Global Health Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/SOHO/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## SOFA — PT Solusi Environment Asia Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/SOFA/company/ (diakses 2026-12-06).
+- Status IR: website dianalisis.
+
+## SOCI — PT Soechi Lines Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/SOCI/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SNLK — PT Sunter Lakeside Hotel Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/SNLK/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SMSM — PT Selamat Sempurna Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/SMSM/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SMMA — PT Sinar Mas Multiartha Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/SMMA/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SMLE — PT Sinergi Multi Lestarindo Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/SMLE/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SMKM — PT Sumber Mas Konstruksi Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/SMKM/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SMMT — PT Golden Eagle Energy Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/SMMT/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SMRA — PT Summarecon Agung Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/SMRA/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SMIL — PT Sarana Mitra Luas Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/SMIL/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SMKL — PT Satyamitra Kemas Lestari Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/SMKL/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SMCB — PT Solusi Bangun Indonesia Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/SMCB/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SMDM — PT Suryamas Dutamakmur Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/SMDM/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SMBR — PT Semen Baturaja (Persero) Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/SMBR/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SLIS — PT Gaya Abadi Sempurna Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/SLIS/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SKRN — PT Superkrane Mitra Utama Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/SKRN/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SKLT — PT Sekar Laut Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/SKLT/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SMDR — PT Samudera Indonesia Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/SMDR/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SIPD — PT Sreeya Sewu Indonesia Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/SIPD/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SINI — PT Singaraja Putra Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/SINI/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SMAR — PT Sinar Mas Agro Resources and Technology Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/SMAR/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SILO — PT Siloam International Hospitals Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/SILO/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SICO — PT Sigma Energy Compressindo Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/SICO/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SIMP — PT Salim Ivomas Pratama Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/SIMP/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SKBM — PT Sekar Bumi Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/SKBM/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SHIP — PT Sillo Maritime Perdana Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/SHIP/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SHID — PT Hotel Sahid Jaya International Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/SHID/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SGRO — PT Prime Agri Resources Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/SGRO/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SGER — PT Sumber Global Energy Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/SGER/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SFAN — PT Surya Fajar Capital Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/SFAN/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SEMA — PT Semacom Integrated Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/SEMA/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SDRA — PT Bank Woori Saudara Indonesia 1906 Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/SDRA/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SDPC — PT Millennium Pharmacon International Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/SDPC/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SDMU — PT Sidomulyo Selaras Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/SDMU/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SCNP — PT Selaras Citra Nusantara Perkasa Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/SCNP/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SCMA — PT Surya Citra Media Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/SCMA/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SCCO — PT Supreme Cable Manufacturing & Commerce Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/SCCO/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SBMA — PT Surya Biru Murni Acetylene Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/SBMA/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SATU — PT Kota Satu Properti Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/SATU/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SAPX — PT Satria Antaran Prima Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/SAPX/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SAMF — PT Saraswanti Anugerah Makmur Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/SAMF/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SAME — PT Sarana Meditama Metropolitan Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/SAME/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SAGE — PT Saptausaha Gemilangindah Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/SAGE/company/ (diakses 2026-12-07).
+- Status IR: website dianalisis.
+
+## SAFE — PT Steady Safe Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/SAFE/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## RUNS — PT Global Sukses Solusi Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/RUNS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## SMGA — PT Sumber Mineral Global Abadi Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/SMGA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## RSGK — PT Kedoya Adyaraya Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/RSGK/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## RSCH — PT Charlie Hospital Semarang Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/RSCH/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## RUIS — PT Radiant Utama Interinsco Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/RUIS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ROTI — PT Nippon Indosari Corpindo Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/ROTI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## RONY — PT Aracord Nusantara Group Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/RONY/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## RODA — PT Pikko Land Development Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/RODA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## RMKO — PT Royaltama Mulia Kontraktorindo Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/RMKO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ROCK — PT Rockfields Properti Indonesia Tbk.
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/ROCK/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## RMKE — PT RMK Energy Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/RMKE/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## RLCO — PT Abadi Lestari Indonesia Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/RLCO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## RISE — PT Jaya Sukses Makmur Sentosa Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/RISE/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## RIGS — PT Rig Tenders Indonesia Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/RIGS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## RGAS — PT Kian Santang Muliatama Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/RGAS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## RICY — PT Ricky Putra Globalindo Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/RICY/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## RELI — PT Reliance Sekuritas Indonesia Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/RELI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## RELF — PT Graha Mitra Asia Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/RELF/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## REAL — PT Repower Asia Indonesia Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/REAL/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## RDTX — PT Roda Vivatex Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/RDTX/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## RCCC — PT Utama Radar Cahaya Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/RCCC/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## RBMS — PT Ristia Bintang Mahkotasejati Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/RBMS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## RATU — PT Raharja Energi Cepu Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/RATU/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## RANC — PT Supra Boga Lestari Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/RANC/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## RALS — PT Ramayana Lestari Sentosa Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/RALS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## RAJA — PT Rukun Raharja Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/RAJA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## RAFI — PT Sari Kreasi Boga Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/RAFI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PZZA — PT Sarimelati Kencana Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/PZZA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## RAAM — PT Tripar Multivision Plus Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/RAAM/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PYFA — PT Pyridam Farma Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/PYFA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PURI — PT Puri Global Sukses Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/PURI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PWON — PT Pakuwon Jati Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/PWON/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PURA — PT Putra Rajawali Kencana Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/PURA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PUDP — PT Pudjiadi Prestige Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/PUDP/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PTSP — PT Pioneerindo Gourmet International Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/PTSP/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PTSN — PT Sat Nusapersada Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/PTSN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PTPW — PT Pratama Widya Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/PTPW/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PTRO — PT Petrosea Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/PTRO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PTPS — PT Pulau Subur Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/PTPS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PTMR — PT Master Print Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/PTMR/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PTPP — PT PP (Persero) Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/PTPP/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PTMP — PT Mitra Pack Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/PTMP/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PTDU — PT Djasa Ubersakti Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/PTDU/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PTIS — PT Indo Straits Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/PTIS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PSSI — PT IMC Pelita Logistik Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/PSSI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PSKT — PT Red Planet Indonesia Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/PSKT/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PSGO — PT Palma Serasih Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/PSGO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PSDN — PT Prasidha Aneka Niaga Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/PSDN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PSAB — PT J Resources Asia Pasifik Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/PSAB/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PSAT — PT Pancaran Samudera Transport Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/PSAT/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PRIM — PT Royal Prima Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/PRIM/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PRDA — PT Prodia Widyahusada Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/PRDA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PRAY — PT Famon Awal Bros Sedaya Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/PRAY/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PPRO — PT Pembangunan Perumahan Properti Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/PPRO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PPRE — PT PP Presisi Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/PPRE/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PPRI — PT Paperocks Indonesia Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/PPRI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PPGL — PT Prima Globalindo Logistik Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/PPGL/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## POWR — PT Cikarang Listrindo Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/POWR/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PORT — PT Nusantara Pelabuhan Handal Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/PORT/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## POLY — PT Asia Pacific Fibers Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/POLY/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## POLU — PT Golden Flower Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/POLU/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## POLI — PT Pollux Hotels Group Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/POLI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## POLA — PT Pool Advista Finance Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/POLA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PNSE — PT Pudjiadi and Sons Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/PNSE/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PNLF — PT Panin Financial Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/PNLF/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PNIN — PT Paninvest Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/PNIN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PNBS — PT Bank Panin Dubai Syariah Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/PNBS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PNGO — PT AEP Pinago Plantations Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/PNGO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PNBN — PT Bank Pan Indonesia Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/PNBN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PMMP — PT Panca Mitra Multiperdana Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/PMMP/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PMUI — PT Prima Multi Usaha Indonesia Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/PMUI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PMJS — PT Putra Mandiri Jembar Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/PMJS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PLIN — PT Plaza Indonesia Realty Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/PLIN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PLAN — PT Planet Properindo Jaya Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/PLAN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PJHB — PT Pelayaran Jaya Hidup Baru Tbk
+- Klasifikasi: IDX IC Transportasi dan Logistik.
+- Sumber: stockanalysis.com/quote/idx/PJHB/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PKPK — PT Paragon Karya Perkasa Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/PKPK/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PJAA — PT Pembangunan Jaya Ancol Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/PJAA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PIPA — PT Oxala Energy International Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/PIPA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PICO — PT Pelangi Indah Canindo Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/PICO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PGUN — PT Pradiksi Gunatama Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/PGUN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PGLI — PT Pembangunan Graha Lestari Indah Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/PGLI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PGJO — PT Bahtera Bumi Raya Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/PGJO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PEVE — PT Penta Valent Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/PEVE/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PEHA — PT Phapros Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/PEHA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PEGE — PT Panca Global Kapital Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/PEGE/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PDPP — PT Primadaya Plastisindo Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/PDPP/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PDES — PT Destinasi Tirta Nusantara Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/PDES/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PCAR — PT Prima Cakrawala Abadi Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/PCAR/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PBSA — PT Paramita Bangun Sarana Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/PBSA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PBRX — PT Pan Brothers Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/PBRX/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PART — PT Cipta Perdana Lancar Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/PART/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PBID — PT Panca Budi Idaman Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/PBID/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PANS — PT Panin Sekuritas Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/PANS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PAMG — PT Bima Sakti Pertiwi Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/PAMG/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PANR — PT Panorama Sentrawisata Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/PANR/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PANI — PT Pantai Indah Kapuk Dua Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/PANI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PADI — PT Minna Padi Investama Sekuritas Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/PADI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PALM — PT Provident Investasi Bersama Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/PALM/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PADA — PT Personel Alih Daya Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/PADA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PACK — PT Abadi Nusantara Hijau Investama Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/PACK/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## OPMS — PT Optima Prima Metal Sinergi Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/OPMS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## OMRE — PT Indonesia Prima Property Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/OMRE/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## OMED — PT Jayamas Medica Industri Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/OMED/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## OLIV — PT Atlas Nexus Group Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/OLIV/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## OKAS — PT Ancora Indonesia Resources Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/OKAS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## OILS — PT Indo Oil Perkasa Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/OILS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## OBMD — PT OBM Drilchem Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/OBMD/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## OBAT — PT Brigit Biofarmaka Technologi Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/OBAT/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## NZIA — PT Nusantara Almazia Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/NZIA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## OASA — PT Maharaksa Biru Energi Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/OASA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## NTBK — PT Nusatama Berkah Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/NTBK/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## NSSS — PT Nusantara Sawit Sejahtera Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/NSSS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## NRCA — PT Nusa Raya Cipta Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/NRCA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## NPGF — PT Nusa Palapa Gemilang Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/NPGF/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## NOBU — PT Bank Nationalnobu Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/NOBU/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## NIRO — PT City Retail Developments Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/NIRO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## NISP — PT Bank OCBC NISP Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/NISP/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## NINE — PT Techno9 Indonesia Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/NINE/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## NIKL — PT Pelat Timah Nusantara Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/NIKL/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## NICL — PT PAM Mineral Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/NICL/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## NICE — PT Adhi Kartiko Pratama Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/NICE/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## NFCX — PT NFC Indonesia Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/NFCX/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## NICK — PT Charnic Capital Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/NICK/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## NETV — PT MDTV Media Technologies Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/NETV/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## NEST — PT Esta Indonesia Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/NEST/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## NELY — PT Pelayaran Nelly Dwi Putri Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/NELY/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## NCKL — PT Trimegah Bangun Persada Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/NCKL/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## NAYZ — PT Hassana Boga Sejahtera Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/NAYZ/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## NATO — PT Olympus Strategic Indonesia Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/NATO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## NASA — PT Andalan Perkasa Abadi Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/NASA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## NASI — PT Wahana Inti Makmur Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/NASI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## NANO — PT Nanotech Indonesia Global Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/NANO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## NAIK — PT Adiwarna Anugerah Abadi Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/NAIK/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MYTX — PT Asia Pacific Investama Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/MYTX/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MYOR — PT Mayora Indah Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/MYOR/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MYOH — PT Samindo Resources Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/MYOH/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MTWI — PT Malacca Trust Wuwungan Insurance Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/MTWI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MUTU — PT Mutuagung Lestari Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/MUTU/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MTSM — PT Metro Realty Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/MTSM/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MTPS — PT Meta Epsi Tbk.
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/MTPS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MTMH — PT Murni Sadar Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/MTMH/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MTLA — PT Metropolitan Land Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/MTLA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MTFN — PT Capitalinc Investment Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/MTFN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MTEL — PT Dayamitra Telekomunikasi Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/MTEL/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MTDL — PT Metrodata Electronics Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/MTDL/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MSTI — PT Mastersystem Infotama Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/MSTI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MSIN — PT MNC Digital Entertainment Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/MSIN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MSJA — PT Multi Spunindo Jaya Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/MSJA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MSIE — PT Multisarana Intan Eduka Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/MSIE/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MREI — PT Maskapai Reasuransi Indonesia Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/MREI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MRAT — PT Mustika Ratu Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/MRAT/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MPXL — PT MPX Logistics International Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/MPXL/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MPRO — PT Maha Properti Indonesia Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/MPRO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MPPA — PT Matahari Putra Prima Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/MPPA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MPOW — PT Megapower Makmur Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/MPOW/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MPMX — PT Mitra Pinasthika Mustika Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/MPMX/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MPIX — PT Mitra Pedagang Indonesia Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/MPIX/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MOLI — PT Madusari Murni Indah Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/MOLI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MORA — PT Mora Telematika Indonesia Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/MORA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MMLP — PT Mega Manunggal Property Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/MMLP/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MNCN — PT Media Nusantara Citra Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/MNCN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MMIX — PT Multi Medika Internasional Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/MMIX/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MLPT — PT Multipolar Technology Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/MLPT/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MLPL — PT Multipolar Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/MLPL/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MLIA — PT Mulia Industrindo Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/MLIA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MLBI — PT Multi Bintang Indonesia Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/MLBI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MKTR — PT Menthobi Karyatama Raya Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/MKTR/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MKPI — PT Metropolitan Kentjana Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/MKPI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MKNT — PT Mitra Komunikasi Nusantara Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/MKNT/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MKAP — PT Multikarya Asia Pasifik Raya Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/MKAP/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MITI — PT Mitra Investindo Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/MITI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MIRA — PT Mitra International Resources Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/MIRA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MINA — PT Sanurhasta Mitra Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/MINA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MINE — PT Sinar Terang Mandiri Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/MINE/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MIDI — PT Midi Utama Indonesia Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/MIDI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MICE — PT Multi Indocitra Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/MICE/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MHKI — PT Multi Hanna Kreasindo Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/MHKI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MGNA — PT Magna Investama Mandiri Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/MGNA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MGRO — PT Mahkota Group Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/MGRO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MGLV — PT NexAI Digital Infrastruktur Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/MGLV/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MFMI — PT Multifiling Mitra Indonesia Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/MFMI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MERK — PT Merck Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/MERK/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MERI — PT Merry Riana Edukasi Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/MERI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MENN — PT Menn Teknologi Indonesia Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/MENN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MEJA — PT Harta Djaya Karya Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/MEJA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MEGA — PT Bank Mega Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/MEGA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MEDS — PT Hetzer Medical Indonesia Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/MEDS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MDRN — PT Modern Internasional Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/MDRN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MDLN — PT Modernland Realty Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/MDLN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MDKI — PT Emdeki Utama Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/MDKI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MDLA — PT Medela Potentia Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/MDLA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MDIY — PT Daya Intiguna Yasa Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/MDIY/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MDIA — PT Intermedia Capital Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/MDIA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MCOR — PT Bank China Construction Bank Indonesia Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/MCOR/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MBTO — PT Martina Berto Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer (Consumer Non-Cyclicals).
+- Sumber: stockanalysis.com/quote/idx/MBTO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MCOL — PT Prima Andalan Mandiri Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/MCOL/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MCAS — PT M Cash Integrasi Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/MCAS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MBAP — PT Mitrabara Adiperdana Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/MBAP/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MBSS — PT Mitrabahtera Segara Sejati Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/MBSS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MAYA — PT Bank Mayapada Internasional Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/MAYA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MAXI — PT Maxindo Karya Anugerah Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/MAXI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MASB — PT Bank Multiarta Sentosa Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/MASB/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MARK — PT Mark Dynamics Indonesia Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/MARK/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MARI — PT Mahaka Radio Integra Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/MARI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MANG — PT Manggung Polahraya Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/MANG/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MAIN — PT Malindo Feedmill Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/MAIN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MAHA — PT Mandiri Herindo Adiperkasa Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/MAHA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## LUCK — PT Sentral Mitra Informatika Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/LUCK/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MAPB — PT Map Boga Adiperkasa Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/MAPB/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## LUCY — PT Lima Dua Lima Tiga Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/LUCY/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## LTLS — PT Lautan Luas Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/LTLS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## LSIP — PT Perusahaan Perkebunan London Sumatra Indonesia Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/LSIP/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## LPPS — PT Lenox Pasifik Investama Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/LPPS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## LPLI — PT Star Pacific Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/LPLI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## LPPF — PT MDS Retailing Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/LPPF/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## LPKR — PT Lippo Karawaci Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/LPKR/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## LPIN — PT Multi Prima Sejahtera Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/LPIN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## LRNA — PT Eka Sari Lorena Transport Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/LRNA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## LPGI — PT Lippo General Insurance Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/LPGI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## LPCK — PT Lippo Cikarang Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/LPCK/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## LOPI — PT Logisticsplus International Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/LOPI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## LMSH — PT Lionmesh Prima Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/LMSH/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## LMPI — PT Langgeng Makmur Industri Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/LMPI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## LIVE — PT Homeco Victoria Makmur Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/LIVE/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## LMAX — PT Lupromax Pelumas Indonesia Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/LMAX/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## LION — PT Lion Metal Works Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/LION/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## LFLO — PT Imago Mulia Persada Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/LFLO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## LIFE — PT MSIG Life Insurance Indonesia Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/LIFE/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## LINK — PT Link Net Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/LINK/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## LEAD — PT Logindo Samudramakmur Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/LEAD/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## LCKM — PT LCK Global Kedaton Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/LCKM/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## LAPD — PT Leyand International Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/LAPD/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## LAND — PT Trimitra Propertindo Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/LAND/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## LABS — PT UBC Medical Indonesia Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/LABS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## LAJU — PT Jasa Berdikari Logistics Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/LAJU/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KUAS — PT Ace Oldfields Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/KUAS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KRYA — PT Bangun Karya Perkasa Jaya Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/KRYA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KSIX — PT Kentanix Supra International Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/KSIX/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KREN — PT Quantum Clovera Investama Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/KREN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KRAS — PT Krakatau Steel (Persero) Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/KRAS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KPIG — PT MNC Tourism Indonesia Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/KPIG/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## LABA — PT Green Power Group Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/LABA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KOTA — PT DMS Propertindo Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/KOTA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KOPI — PT Mitra Energi Persada Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/KOPI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KONI — PT Perdana Bangun Pusaka Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/KONI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KOKA — PT Koka Indonesia Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/KOKA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KOIN — PT Kokoh Inti Arebama Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/KOIN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KOBX — PT Kobexindo Tractors Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/KOBX/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KOCI — PT Kokoh Exa Nusantara Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/KOCI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KMDS — PT Kurniamitra Duta Sentosa Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/KMDS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KLIN — PT Klinko Karya Imaji Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/KLIN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KMTR — PT Kirana Megatara Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/KMTR/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KLAS — PT Pelayaran Kurnia Lautan Semesta Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/KLAS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KKES — PT Kusuma Kemindo Sentosa Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/KKES/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KJEN — PT Krida Jaringan Nusantara Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/KJEN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KKGI — PT Resource Alam Indonesia Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/KKGI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KIOS — PT Kioson Komersial Indonesia Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/KIOS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KINO — PT Kino Indonesia Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/KINO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KIJA — PT Kawasan Industri Jababeka Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/KIJA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KING — PT Hoffmen Cleanindo Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/KING/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KIAS — PT Keramika Indonesia Assosiasi Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/KIAS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KETR — PT Ketrosden Triasmitra Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/KETR/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KICI — PT Kedaung Indah Can Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/KICI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KEJU — PT Mulia Boga Raya Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/KEJU/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KEEN — PT Kencana Energi Lestari Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/KEEN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KDSI — PT Kedawung Setia Industrial Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/KDSI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KDTN — PT Puri Sentul Permai Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/KDTN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KBLV — PT First Media Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/KBLV/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KBLM — PT Kabelindo Murni Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/KBLM/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KBAG — PT Karya Bersama Anugerah Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/KBAG/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KARW — PT Meratus Jasa Prima Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/KARW/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KBLI — PT KMI Wire and Cable Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/KBLI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## JTPE — PT Jasuindo Tiga Perkasa Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/JTPE/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KAEF — PT Kimia Farma Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/KAEF/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KAQI — PT Jantra Grupo Indonesia Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/KAQI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## JSPT — PT Jakarta Setiabudi Internasional Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/JSPT/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## JRPT — PT Jaya Real Property, Tbk.
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/JRPT/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## JPFA — PT Japfa Comfeed Indonesia Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/JPFA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## JKON — PT Jaya Konstruksi Manggala Pratama Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/JKON/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## JIHD — PT Jakarta International Hotels & Development Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/JIHD/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## JECC — PT Jembo Cable Company Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/JECC/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## JGLE — PT Graha Andrasentra Propertindo Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/JGLE/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## JAYA — PT Armada Berjaya Trans Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/JAYA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## JAWA — PT Jaya Agra Wattie Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/JAWA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## JATI — PT Informasi Teknologi Indonesia Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/JATI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## JAST — PT Jasnita Telekomindo Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/JAST/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ITMA — PT Sumber Energi Andalan Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/ITMA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## JARR — PT Jhonlin Agro Raya Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/JARR/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ISSP — PT Steel Pipe Industry of Indonesia Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/ISSP/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ISEA — PT Indo American Seafoods Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/ISEA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ITIC — PT Indonesian Tobacco Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/ITIC/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ISAP — PT Isra Presisi Indonesia Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/ISAP/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## JMAS — PT Asuransi Jiwa Syariah Jasa Mitra Abadi Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/JMAS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## IRSX — PT Folago Global Nusantara Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/IRSX/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## IRRA — PT Itama Ranoraya Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/IRRA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## IPTV — PT MNC Vision Networks Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/IPTV/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## IPPE — PT Indo Pureco Pratama Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/IPPE/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## IPOL — PT Indopoly Swakarsa Industry Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/IPOL/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## IPCM — PT Jasa Armada Indonesia Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/IPCM/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## IPCC — PT Indonesia Kendaraan Terminal Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/IPCC/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## IPAC — PT Era Graharealty Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/IPAC/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## IOTF — PT Sumber Sinergi Makmur Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/IOTF/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## INTP — PT Indocement Tunggal Prakarsa Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/INTP/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## INTD — PT Inter Delta Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/INTD/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## INRU — PT Toba Pulp Lestari Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/INRU/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## INTA — PT Intraco Penta Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/INTA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## INPP — PT Indonesian Paradise Property Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/INPP/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## INPS — PT Indah Prakasa Sentosa Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/INPS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## INPC — PT Bank Artha Graha Internasional Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/INPC/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## INOV — PT Inocycle Technology Group Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/INOV/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## INET — PT Sinergi Inti Andalan Prima Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/INET/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## INDY — PT Indika Energy Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/INDY/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## INDS — PT Indospring Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/INDS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## INDX — PT Tanah Laut Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/INDX/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## INDR — PT Indo-Rama Synthetics Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/INDR/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## INCF — PT Indo Komoditi Korpora Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/INCF/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## INCI — PT Intanwijaya Internasional Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/INCI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## INAI — PT Indal Aluminium Industry Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/INAI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## INDO — PT Royalindo Investa Wijaya Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/INDO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## INAF — PT Indofarma Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/INAF/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## IMPC — PT Impack Pratama Industri Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/IMPC/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## IMJS — PT Indomobil Multi Jasa Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/IMJS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## IMAS — PT Indomobil Sukses Internasional Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/IMAS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## IKPM — PT Ikapharmindo Putramas Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/IKPM/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## IKBI — PT Sumi Indo Kabel Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/IKBI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## IKAI — PT Intikeramik Alamasri Industri Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/IKAI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## IKAN — PT Era Mandiri Cemerlang Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/IKAN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## IGAR — PT Champion Pacific Indonesia Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/IGAR/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## IFSH — PT Ifishdeco Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/IFSH/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## IFII — PT Indonesia Fibreboard Industry Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/IFII/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## IDPR — PT Indonesia Pondasi Raya Tbk
+- Klasifikasi: IDX IC Infrastructures.
+- Sumber: stockanalysis.com/quote/idx/IDPR/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## IDEA — PT Idea Indonesia Akademi Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/IDEA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ICON — PT Island Concepts Indonesia Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/ICON/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## IBOS — PT Indo Boga Sukses Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/IBOS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## IBFN — PT Intan Baru Prana Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/IBFN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## IBST — PT Inti Bangun Sejahtera Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/IBST/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## HYGN — PT Ecocare Indo Pasifik Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/HYGN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## IATA — PT Karya Pacific Energy Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/IATA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## HUMI — PT Humpuss Maritim Internasional Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/HUMI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## HRTA — PT Hartadinata Abadi Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/HRTA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## HRME — PT Menteng Heritage Realty Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/HRME/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## HOPE — PT Harapan Duta Pertiwi Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/HOPE/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## HOMI — PT Grand House Mulia Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/HOMI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## HOKI — PT Buyung Poetra Sembada Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/HOKI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## HMSP — PT Hanjaya Mandala Sampoerna Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/HMSP/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## HITS — PT Humpuss Intermoda Transportasi Tbk.
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/HITS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## HILL — PT Hillcon Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/HILL/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## HGII — PT Hero Global Investment Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/HGII/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## HERO — PT DFI Retail Nusantara Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/HERO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## HEXA — PT Hexindo Adiperkasa Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/HEXA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## HELI — PT Jaya Trishindo Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/HELI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## HEAL — PT Medikaloka Hermina Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/HEAL/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## HDIT — PT Hensel Davest Indonesia Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/HDIT/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## HDFA — PT Radana Bhaskara Finance Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/HDFA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## HBAT — PT Minahasa Membangun Hebat Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/HBAT/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## HATM — PT Habco Trans Maritima Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/HATM/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## HALO — PT Haloni Jane Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/HALO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## HAJJ — PT Arsy Buana Travelindo Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/HAJJ/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## HAIS — PT Hasnur Internasional Shipping Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/HAIS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## HADE — PT Himalaya Energi Perkasa Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/HADE/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## GZCO — PT Gozco Plantations Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/GZCO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## GWSA — PT Greenwood Sejahtera Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/GWSA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## GUNA — PT Gunanusa Eramandiri Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer (Consumer Non-Cyclicals).
+- Sumber: stockanalysis.com/quote/idx/GUNA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## GULA — PT Aman Agrindo Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/GULA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## GTSI — PT GTS Internasional Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/GTSI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## GTBO — PT Garda Tujuh Buana Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/GTBO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## GTRA — PT Grahaprima Suksesmandiri Tbk
+- Klasifikasi: IDX IC Transportasi dan Logistik.
+- Sumber: stockanalysis.com/quote/idx/GTRA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## GSMF — PT Equity Development Investment Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/GSMF/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## GRPM — PT Graha Prima Mentari Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/GRPM/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## GRPH — PT Griptha Putra Persada Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/GRPH/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## GRIA — PT Ingria Pratama Capitalindo Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/GRIA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## GPRA — PT Perdana Gapuraprima Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/GPRA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## GPSO — PT Geoprima Solusi Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/GPSO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## GOOD — PT Garudafood Putra Putri Jaya Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/GOOD/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## GOLD — PT Visi Telekomunikasi Infrastruktur Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/GOLD/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## GOLF — PT Intra Golflink Resorts Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/GOLF/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## GMTD — PT Gowa Makassar Tourism Development Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/GMTD/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## GLVA — PT Galva Technologies Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/GLVA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## GMFI — PT Garuda Maintenance Facility Aero Asia Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/GMFI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## GLOB — PT Globe Kita Terang Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/GLOB/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## GJTL — PT Gajah Tunggal Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/GJTL/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## GIAA — PT Garuda Indonesia (Persero) Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/GIAA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## GHON — PT Gihon Telekomunikasi Indonesia Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/GHON/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## GGRP — PT Gunung Raja Paksi Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/GGRP/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## GGRM — PT Gudang Garam Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/GGRM/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## GEMS — PT Golden Energy Mines Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/GEMS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## GDYR — PT Goodyear Indonesia Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/GDYR/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## GEMA — PT Gema Grahasarana Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/GEMA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## GDST — PT Gunawan Dianjaya Steel Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/GDST/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## FWCT — PT Wijaya Cahaya Timber Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/FWCT/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## FUTR — PT Futura Energi Global Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/FUTR/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## FUJI — PT Fuji Finance Indonesia Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/FUJI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## FPNI — PT Lotte Chemical Titan Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/FPNI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## FORU — PT Fortune Indonesia Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/FORU/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## FORE — PT Fore Kopi Indonesia Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/FORE/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## FOOD — PT Sentra Food Indonesia Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/FOOD/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## FOLK — PT Multi Garam Utama Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/FOLK/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## FMII — PT Fortune Mate Indonesia Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/FMII/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## FLMC — PT Falmaco Nonwoven Industri Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/FLMC/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## FITT — PT Fortune Resources Investment Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/FITT/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## FISH — PT FKS Multi Agro Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/FISH/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## FIRE — PT Alfa Energi Investama Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/FIRE/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## FIMP — PT Fimperkasa Utama Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/FIMP/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## FILM — PT MD Entertainment Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/FILM/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## FASW — PT Fajar Surya Wisesa Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/FASW/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## FAST — PT Fast Food Indonesia Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/FAST/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## FAPA — PT FAP Agri Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/FAPA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## EURO — PT Estee Gold Feet Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/EURO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ESTI — PT Ever Shine Tex Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/ESTI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ESTA — PT Esta Multi Usaha Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/ESTA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ESIP — PT Sinergi Inti Plastindo Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/ESIP/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ERTX — PT Eratex Djaja Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/ERTX/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ERAL — PT Sinar Eka Selaras Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/ERAL/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ERAA — PT Erajaya Swasembada Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/ERAA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## EPMT — PT Enseval Putera Megatrading Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/EPMT/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## EPAC — PT Megalestari Epack Sentosaraya Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/EPAC/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ENZO — PT Morenzo Abadi Perkasa Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/ENZO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ENRG — PT Energi Mega Persada Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/ENRG/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ENAK — PT Champ Resto Indonesia Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/ENAK/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## EMTK — PT Elang Mahkota Teknologi Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/EMTK/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## EMDE — PT Megapolitan Developments Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/EMDE/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## EMAS — PT Merdeka Gold Resources Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/EMAS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ELTY — PT Bakrieland Development Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/ELTY/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ELSA — PT Elnusa Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/ELSA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ELIT — PT Data Sinergitama Jaya Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/ELIT/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ELPI — PT Pelayaran Nasional Ekalya Purnamasari Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/ELPI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## EKAD — PT Ekadharma International Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/EKAD/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## EDGE — PT Indointernet Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/EDGE/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ECII — PT Electronic City Indonesia Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/ECII/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## EAST — PT Eastparc Hotel Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/EAST/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DYAN — PT Dyandra Media International Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/DYAN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DWGL — PT Dwi Guna Laksana Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/DWGL/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DVLA — PT Darya-Varia Laboratoria Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/DVLA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DUTI — PT Duta Pertiwi Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/DUTI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DSSA — PT Dian Swastatika Sentosa Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/DSSA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DSNG — PT Dharma Satya Nusantara Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/DSNG/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DSFI — PT Dharma Samudera Fishing Industries Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/DSFI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DRMA — PT Dharma Polimetal Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/DRMA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DPUM — PT Dua Putra Utama Makmur Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/DPUM/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DPNS — PT Duta Pertiwi Nusantara Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/DPNS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DOOH — PT Era Media Sejahtera Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/DOOH/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DOSS — PT Global Sukses Digital Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/DOSS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DOID — PT Buma Internasional Grup Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/DOID/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DNET — PT Indoritel Makmur Internasional Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/DNET/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DNAR — PT Bank Oke Indonesia Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/DNAR/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DMND — PT Diamond Food Indonesia Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/DMND/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DMMX — PT Digital Mediatama Maxima Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/DMMX/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DMAS — PT Puradelta Lestari Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/DMAS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DLTA — PT Delta Djakarta Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/DLTA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DKFT — PT Central Omega Resources Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/DKFT/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DKHH — PT Cipta Sarana Medika Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/DKHH/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DIVA — PT Distribusi Voucher Nusantara Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/DIVA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DILD — PT Intiland Development Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/DILD/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DIGI — PT Arkadia Digital Media Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/DIGI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DGWG — PT Delta Giri Wacana Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/DGWG/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DGNS — PT Diagnos Laboratorium Utama Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/DGNS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DGIK — PT Nusa Konstruksi Enjiniring Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/DGIK/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DFAM — PT Dafam Property Indonesia Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/DFAM/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DEPO — PT Caturkarda Depo Bangunan Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/DEPO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DEWA — PT Darma Henwa Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/DEWA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DEWI — PT Dewi Shri Farmindo Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/DEWI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DEFI — PT Danasupra Erapacific Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/DEFI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DAYA — PT Duta Intidaya Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/DAYA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DCII — PT DCI Indonesia Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/DCII/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DATA — PT Remala Abadi Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/DATA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DART — PT Duta Anggada Realty Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/DART/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DADA — PT Diamond Citra Propertindo Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/DADA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DAAZ — PT Daaz Bara Lestari Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/DAAZ/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CYBR — PT ITSEC Asia Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/CYBR/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CUAN — PT Petrindo Jaya Kreasi Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/CUAN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CTTH — PT Citatah Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/CTTH/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CTRA — PT Ciputra Development Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/CTRA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CTBN — PT Citra Tubindo Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/CTBN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CSRA — PT Cisadane Sawit Raya Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/CSRA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CSMI — PT Cipta Selera Murni Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/CSMI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CSIS — PT Cahayasakti Investindo Sukses Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/CSIS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CSAP — PT Catur Sentosa Adiprana Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/CSAP/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CRSN — PT Carsurin Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/CRSN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CRAB — PT Toba Surimi Industries Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/CRAB/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## COIN — PT Indokripto Koin Semesta Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/COIN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CPRO — PT Central Proteina Prima Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/CPRO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## COCO — PT Wahana Interfood Nusantara Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/COCO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CNMA — PT Nusantara Sejahtera Raya Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/CNMA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## COAL — PT Black Diamond Resources Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/COAL/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CNKO — PT Exploitasi Energi Indonesia Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/CNKO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CMRY — PT Cisarua Mountain Dairy Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/CMRY/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CMPP — PT AirAsia Indonesia Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/CMPP/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CMNT — PT Cemindo Gemilang Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/CMNT/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CMNP — PT Citra Marga Nusaphala Persada Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/CMNP/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CLPI — PT Colorpak Indonesia Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/CLPI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CLEO — PT Sariguna Primatirta Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/CLEO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CLAY — PT Citra Putra Realty Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/CLAY/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CITY — PT Natura City Developments Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/CITY/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CITA — PT Cita Mineral Investindo Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/CITA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CINT — PT Chitose Internasional Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/CINT/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CHIP — PT Pelita Teknologi Global Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/CHIP/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CHEM — PT Chemstar Indonesia Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/CHEM/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CHEK — PT Diastika Biotekindo Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/CHEK/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CGAS — PT Citra Nusantara Gemilang Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/CGAS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CFIN — PT Clipan Finance Indonesia Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/CFIN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CENT — PT Centratama Telekomunikasi Indonesia Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/CENT/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CEKA — PT Wilmar Cahaya Indonesia Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/CEKA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CDIA — PT Chandra Daya Investasi Tbk.
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/CDIA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CCSI — PT Communication Cable Systems Indonesia Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/CCSI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CBUT — PT Citra Borneo Utama Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/CBUT/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CBPE — PT Citra Buana Prasida Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/CBPE/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CBRE — PT Cakra Buana Resources Energi Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/CBRE/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CBDK — PT Bangun Kosambi Sukses Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/CBDK/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CASS — PT Cahaya Aero Services Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/CASS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CASH — PT Cashlez Worldwide Indonesia Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/CASH/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CASA — PT Capital Financial Indonesia Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/CASA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CARS — PT Industri dan Perdagangan Bintraco Dharma Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/CARS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CARE — PT Metro Healthcare Indonesia Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/CARE/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CAMP — PT Campina Ice Cream Industry Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/CAMP/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CANI — PT Capitol Nusantara Indonesia Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/CANI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BWPT — PT Eagle High Plantations Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/BWPT/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BVIC — PT Bank Victoria International Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/BVIC/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BUVA — PT Bukit Uluwatu Villa Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/BUVA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BUMI — PT Bumi Resources Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/BUMI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BULL — PT Buana Lintas Lautan Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/BULL/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BUKK — PT Bukaka Teknik Utama Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/BUKK/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BUKA — PT Bukalapak.com Tbk.
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/BUKA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BUDI — PT Budi Starch & Sweetener Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/BUDI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BUAH — PT Segar Kumala Indonesia Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/BUAH/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CAKK — PT Cahayaputra Asa Keramik Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/CAKK/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BYAN — PT Bayan Resources Tbk.
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/BYAN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BTPN — PT Bank SMBC Indonesia Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/BTPN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BTEK — PT Bumi Teknokultura Unggul Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/BTEK/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BTON — PT Betonjaya Manunggal Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/BTON/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BSWD — PT Bank of India Indonesia Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/BSWD/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BSSR — PT Baramulti Suksessarana Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/BSSR/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BSML — PT Bintang Samudera Mandiri Lines Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/BSML/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BSIM — PT Bank Sinarmas Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/BSIM/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BSDE — PT Bumi Serpong Damai Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/BSDE/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BSBK — PT Wulandari Bangun Laksana Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/BSBK/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BRRC — PT Raja Roti Cemerlang Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/BRRC/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BRNA — PT Berlina Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/BRNA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BRMS — PT Bumi Resources Minerals Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/BRMS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BRAM — PT Indo Kordsa Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/BRAM/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BREN — PT Barito Renewables Energy Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/BREN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BPTR — PT Batavia Prosperindo Trans Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/BPTR/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BPFI — PT Woori Finance Indonesia Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/BPFI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BPII — PT Batavia Prosperindo Internasional Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/BPII/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BOLT — PT Garuda Metalindo Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/BOLT/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BOGA — PT Apollo Global Interactive Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/BOGA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BOLA — PT Bali Bintang Sejahtera Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/BOLA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BOBA — PT Formosa Ingredient Factory Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/BOBA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BNLI — PT Bank Permata Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/BNLI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BOAT — PT Newport Marine Services Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/BOAT/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BNII — PT Bank Maybank Indonesia Tbk
+- Klasifikasi: IDX IC Financials.
+- Sumber: stockanalysis.com/quote/idx/BNII/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BNBR — PT Bakrie & Brothers Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/BNBR/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BNGA — PT Bank CIMB Niaga Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/BNGA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BNBA — PT Bank Bumi Arta Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/BNBA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BMTR — PT Global Mediacom Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/BMTR/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BMSR — PT Bintang Mitra Semestaraya Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/BMSR/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BMHS — PT Bundamedik Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: stockanalysis.com/quote/idx/BMHS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BMBL — PT Lavender Bina Cendikia Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/BMBL/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BMAS — PT Bank Kasikorn Indonesia Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/BMAS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BLUE — PT Berkah Prima Perkasa Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/BLUE/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BLTZ — PT Graha Layar Prima Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/BLTZ/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BLTA — PT Berlian Laju Tanker Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/BLTA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BLOG — PT Trimitra Trans Persada Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/BLOG/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BLES — PT Superior Prima Sukses Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/BLES/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BKSW — PT Bank QNB Indonesia Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/BKSW/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BKDP — PT Bukit Darmo Property Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/BKDP/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BKSL — PT Sentul City Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/BKSL/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BJTM — PT Bank Pembangunan Daerah Jawa Timur Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/BJTM/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BJBR — PT Bank Pembangunan Daerah Jawa Barat dan Banten Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/BJBR/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BISI — PT BISI International Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/BISI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BIRD — PT Blue Bird Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/BIRD/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BIPP — PT Bhuwanatala Indah Permai Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/BIPP/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BIPI — PT Astrindo Nusantara Infrastruktur Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/BIPI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BINO — PT Perma Plasindo Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/BINO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BINA — PT Bank Ina Perdana Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/BINA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BIKE — PT Bhineka Inovasi Ketahanan Energi Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/BIKE/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BIMA — PT Primarindo Asia Infrastructure Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/BIMA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BHIT — PT MNC Asia Holding Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/BHIT/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BGTG — PT Bank Ganesha Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/BGTG/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BHAT — PT Bhakti Multi Artha Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/BHAT/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BEST — PT Bekasi Fajar Industrial Estate Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/BEST/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BELL — PT Trisula Textile Industries Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/BELL/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BESS — PT Batulicin Nusantara Maritim Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/BESS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BEKS — PT Bank Pembangunan Daerah Banten Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/BEKS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BEER — PT Jobubu Jarum Minahasa Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/BEER/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BELI — PT Global Digital Niaga Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/BELI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BEEF — PT Estika Tata Tiara Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/BEEF/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BEBS — PT Berkah Beton Sadaya Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/BEBS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BDMN — PT Bank Danamon Indonesia Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/BDMN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BCIP — PT Bumi Citra Permai Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/BCIP/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BDKR — PT Berdikari Pondasi Perkasa Tbk
+- Klasifikasi: IDX IC Infrastructures.
+- Sumber: stockanalysis.com/quote/idx/BDKR/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BCIC — PT Bank JTrust Indonesia Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/BCIC/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BBYB — PT Bank Neo Commerce Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/BBYB/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BCAP — PT MNC Kapital Indonesia Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/BCAP/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BBTN — PT Bank Tabungan Negara (Persero) Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/BBTN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BBSI — PT Krom Bank Indonesia Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/BBSI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BBSS — PT Bumi Benowo Sukses Sejahtera Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/BBSS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BBRM — PT Pelayaran Nasional Bina Buana Raya Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/BBRM/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BBMD — PT Bank Mestika Dharma Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/BBMD/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BBNI — PT Bank Negara Indonesia (Persero) Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/BBNI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BBLD — PT Buana Finance Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/BBLD/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BBHI — PT Allo Bank Indonesia Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/BBHI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BBKP — PT Bank KB Indonesia Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/BBKP/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BAYU — PT Bayu Buana Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/BAYU/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BATR — PT Benteng Api Technic Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/BATR/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BAUT — PT Mitra Angkasa Sejahtera Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/BAUT/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BATA — PT Sepatu Bata Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/BATA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BAPA — PT Bekasi Asri Pemula Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/BAPA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BAPI — PT Bhakti Agung Propertindo Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/BAPI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BANK — PT Bank Aladin Syariah Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/BANK/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BALI — PT Bali Towerindo Sentra Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/BALI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BAJA — PT Saranacentral Bajatama Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/BAJA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BAIK — PT Bersama Mencapai Puncak Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/BAIK/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BACA — PT Bank Capital Indonesia Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/BACA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BABY — PT Multitrend Indo Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/BABY/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BABP — PT Bank MNC Internasional Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/BABP/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## AYLS — PT Arkayana Lestari Grup Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/AYLS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## AYAM — PT Janu Putra Sejahtera Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/AYAM/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## AXIO — PT Tera Data Indonusa Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/AXIO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## AWAN — PT Era Digital Media Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/AWAN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## AVIA — PT Avia Avian Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/AVIA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ATLA — PT Atlantis Subsea Indonesia Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/ATLA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ATIC — PT Anabatic Technologies Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/ATIC/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ATAP — PT Trimitra Prawara Goldland Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/ATAP/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ASSA — PT Adi Sarana Armada Tbk
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: stockanalysis.com/quote/idx/ASSA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ASRI — PT Alam Sutera Realty Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/ASRI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ASRM — PT Asuransi Ramayana Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/ASRM/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ASPR — PT Asia Pramulia Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/ASPR/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ASMI — PT Asuransi Maximus Graha Persada Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/ASMI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ASPI — PT Andalan Sakti Primaindo Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/ASPI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ASLI — PT Asri Karya Lestari Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/ASLI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ASLC — PT Autopedia Sukses Lestari Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/ASLC/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ASJT — PT Asuransi Jasa Tania Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/ASJT/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ASHA — PT Cilacap Samudera Fishing Industry Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/ASHA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ASDM — PT Asuransi Dayin Mitra Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/ASDM/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ASBI — PT Asuransi Bintang Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/ASBI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ASGR — PT Astra Graphia Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/ASGR/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ARTA — PT Arthavest Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/ARTA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ARNA — PT Arwana Citramulia Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/ARNA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ARKO — PT Arkora Hydro Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: stockanalysis.com/quote/idx/ARKO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ARKA — PT Arkha Jayanti Persada Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/ARKA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ARII — PT Atlas Resources Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/ARII/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ARGO — PT Argo Pantes Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: stockanalysis.com/quote/idx/ARGO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## AREA — PT Dunia Virtual Online Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: stockanalysis.com/quote/idx/AREA/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ARCI — PT Archi Indonesia Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/ARCI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## APLN — PT Agung Podomoro Land Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/APLN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## APLI — PT Asiaplast Industries Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/APLI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## APII — PT Arita Prima Indonesia Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/APII/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## APIC — PT Pacific Strategic Financial Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/APIC/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## APEX — PT Apexindo Pratama Duta Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: stockanalysis.com/quote/idx/APEX/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ANJT — PT Austindo Nusantara Jaya Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/ANJT/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ANDI — PT Andira Agro Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/ANDI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## AMOR — PT Ashmore Asset Management Indonesia Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/AMOR/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## AMMS — PT Agung Menjangan Mas Tbk
+- Klasifikasi: IDX IC Consumer Non-Cyclicals.
+- Sumber: stockanalysis.com/quote/idx/AMMS/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## AMIN — PT Ateliers Mecaniques D'Indonesie Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/AMIN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## AMFG — PT Asahimas Flat Glass Tbk
+- Klasifikasi: IDX IC Perindustrian.
+- Sumber: stockanalysis.com/quote/idx/AMFG/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## AMAR — PT Bank Amar Indonesia Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/AMAR/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## AMAN — PT Makmur Berkah Amanda Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: stockanalysis.com/quote/idx/AMAN/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## AMAG — PT Asuransi Multi Artha Guna Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: stockanalysis.com/quote/idx/AMAG/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ALTO — PT Tri Banyan Tirta Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: stockanalysis.com/quote/idx/ALTO/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ALMI — PT Alumindo Light Metal Industry Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: stockanalysis.com/quote/idx/ALMI/company/ (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## SRIL — PT Sri Rejeki Isman Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=SRIL (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## TDPM — PT Tridomain Performance Materials Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=TDPM (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## SUGI — PT Sugih Energy Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=SUGI (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## SKYB — PT Northcliff Citranusa Indonesia Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=SKYB (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## SMRU — PT SMR Utama Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=SMRU (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## SIMA — PT Siwani Makmur Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=SIMA (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## SBAT — PT Sejahtera Bintang Abadi Textile Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=SBAT (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## SCPI — PT Organon Pharma Indonesia Tbk
+- Klasifikasi: IDX IC Kesehatan.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=SCPI (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## RIMO — PT Rimo International Lestari Tbk.
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=RIMO (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PURE — PT Trinitan Metals and Minerals Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=PURE (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## POSA — PT Bliss Properti Indonesia Tbk.
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=POSA (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## POOL — Pool Advista Indonesia Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=POOL (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## POLL — PT Pollux Properties Indonesia Tbk.
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=POLL (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## OCAP — ONIX CAPITAL Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=OCAP (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## NUSA — PT Sinergi Megah Internusa Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=NUSA (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## PLAS — PT Polaris Investama Tbk
+- Klasifikasi: IDX IC Keuangan.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=PLAS (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MTRA — PT Mitra Pemuda Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=MTRA (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## META — Nusantara Infrastructure Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=META (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MAGP — PT Multi Agro Gemilang Plantation Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=MAGP (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## MABA — PT Marga Abhinaya Abadi Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=MABA (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## LCGP — PT Eureka Prima Jakarta Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=LCGP (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## LMAS — PT Limas Indonesia Makmur Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=LMAS (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KBRI — Kertas Basuki Rachmat Indonesia Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=KBRI (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## KAYU — PT Darmi Bersaudara Tbk.
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=KAYU (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## JSKY — PT Sky Energy Indonesia Tbk.
+- Klasifikasi: IDX IC Energi.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=JSKY (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## IIKP — PT Inti Agri Resources Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=IIKP (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## HOME — Hotel Mandarine Regency Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=HOME (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## HOTL — Saraswati Griya Lestari Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=HOTL (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## HKMU — PT HK Metals Utama Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=HKMU (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## GAMA — Aksara Global Development Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=GAMA (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ETWA — Eterindo Wahanatama Tbk
+- Klasifikasi: IDX IC Barang Baku.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=ETWA (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## GOLL — PT Golden Plantation Tbk
+- Klasifikasi: IDX IC Barang Konsumen Primer.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=GOLL (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DEAL — PT Dewata Freightinternational Tbk.
+- Klasifikasi: IDX IC Transportasi & Logistik.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=DEAL (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## DUCK — PT Jaya Bersama Indo Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=DUCK (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ENVY — PT Envy Technologies Indonesia Tbk
+- Klasifikasi: IDX IC Teknologi.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=ENVY (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CPRI — PT Capri Nusa Satu Properti Tbk.
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=CPRI (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## COWL — PT Cowell Development Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=COWL (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CNTX — PT Century Textile Industry Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=CNTX (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## CBMF — PT Cahaya Bintang Medan Tbk
+- Klasifikasi: IDX IC Barang Konsumen Non-Primer.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=CBMF (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BTEL — PT Bakrie Telecom Tbk
+- Klasifikasi: IDX IC Infrastruktur.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=BTEL (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BOSS — PT Borneo Olah Sarana Sukses Tbk.
+- Klasifikasi: IDX IC Energi.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=BOSS (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## BIKA — PT Binakarya Jaya Abadi Tbk.
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=BIKA (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ARTI — PT Ratu Prabu Energi Tbk
+- Klasifikasi: IDX IC Energi.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=ARTI (diakses 2026-12-08).
+- Status IR: website dianalisis.
+
+## ARMY — PT Armidian Karyatama Tbk
+- Klasifikasi: IDX IC Properti & Real Estat.
+- Sumber: idx.co.id/GetCompanyProfilesDetail?KodeEmiten=ARMY (diakses 2026-12-08).
+- Status IR: website dianalisis.
